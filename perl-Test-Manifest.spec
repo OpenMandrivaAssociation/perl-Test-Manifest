@@ -2,12 +2,12 @@
 
 Name:		perl-%{upstream_name}
 Version:	2.026
-Release:	1
+Release:	2
 Summary:	Interact with a t/test_manifest file
 
 License:	GPL or Artistic
 Group:		Development/Perl
-Url:		https://search.cpan.org/dist/%{upstream_name}
+Url:		https://metacpan.org/dist/Test-Manifest
 Source:		http://www.cpan.org/modules/by-module/Test/%{upstream_name}-%{version}.tar.gz
 BuildRequires:	make
 BuildRequires:	perl-Test-Pod
